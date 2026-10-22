@@ -1,49 +1,144 @@
-# ElfenServer
+<div align="center">
 
-Servidor de Tibia baseado em TFS 1.8 para protocolo 8.60, com código C++, conteúdo em Lua e sistemas opcionais de progressão. Este repositório inclui o motor do servidor, scripts e dados do jogo, configuração de exemplo, schema SQL e ferramentas de build.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,18,24&height=220&section=header&text=🧝%20ElfenServer&fontSize=55&fontColor=fff&animation=twinkling&fontAlignY=40&desc=Servidor%20Customizado%20de%20Tibia&descAlignY=62&descSize=20" width="100%"/>
 
-> **Atenção:** vários sistemas customizados existem no código, mas vêm desativados no `config.lua.dist`. A disponibilidade no servidor em execução depende da configuração aplicada e, em alguns casos, de um cliente compatível.
+<br/>
 
-## Comece por aqui
+[![Servidor](https://img.shields.io/badge/🎮%20Servidor-ElfenServer-7455A5?style=for-the-badge)](.)
+[![Base](https://img.shields.io/badge/⚔️%20Base-TFS%201.8-3F51B5?style=for-the-badge)](.)
+[![Protocolo](https://img.shields.io/badge/🛡️%20Protocolo-8.60-DF4B62?style=for-the-badge)](.)
 
-- [Wiki do ElfenServer](documentação/INDEX.md)
-- [Battle Pass](documentação/Battle_Pass.md)
-- [Bosses, raids e desafios](documentação/Bosses_e_Raids.md)
-- [Sistemas do servidor](documentação/Sistemas.md)
-- [Build, instalação e configuração](documentação/Instalacao_e_Config.md)
+<br/>
 
-## O que existe no projeto
+[![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)](https://lua.org)
+[![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org)
+[![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)](https://cmake.org)
+[![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)](https://mariadb.org)
+[![vcpkg](https://img.shields.io/badge/vcpkg-1464A5?style=for-the-badge)](https://vcpkg.io)
 
-- **Conteúdo de criaturas:** centenas de monstros e uma coleção de bosses, raids e encontros de quests em `data/monsters/`.
-- **Battle Pass sazonal:** missões diárias e gerais, trilhas de recompensa gratuita/Deluxe e loja sazonal.
-- **Progressão de caça:** task hunting, bounty tasks, weekly tasks, bestiary/bosstiary e sistema de nível de monstros.
-- **Sistemas de equipamento:** forge, imbuements, weapon proficiency e augments.
-- **Desafios adicionais:** Echo Raid e Soulpit, além de sistemas como prey, wheel e familiars.
-- **Base técnica:** servidor C++, scripts Lua, MariaDB/MySQL e presets CMake/vcpkg.
+</div>
 
-Os recursos e suas dependências estão descritos na [wiki](documentação/INDEX.md). A lista de switches e valores iniciais está em [`config.lua.dist`](config.lua.dist).
+---
 
-## Estrutura
+## 📋 Índice
+
+<div align="center">
+
+| 🐉 Bosses & Sistemas | 🎮 Gameplay | ⚙️ Infra | 📚 Documentação |
+|:---:|:---:|:---:|:---:|
+| [Bosses e Raids](documentação/Bosses_e_Raids.md) | [Battle Pass](documentação/Battle_Pass.md) | [Instalação](documentação/Instalacao_e_Config.md) | [Wiki completa](documentação/INDEX.md) |
+| [Task Board](documentação/Sistemas.md#caça-e-tarefas) | [Task Hunting](documentação/Sistemas.md#task-hunting) | [Build CMake](documentação/Instalacao_e_Config.md#compilar) | [Sistemas](documentação/Sistemas.md) |
+| [Echo Raid](documentação/Bosses_e_Raids.md#echo-raid) | [Bestiary & Prey](documentação/Sistemas.md#bestiary-charms-e-prey) | [Configuração](documentação/Instalacao_e_Config.md#configurar-banco-e-servidor) | [Build & Deploy](documentação/Instalacao_e_Config.md) |
+| [Forge & Imbuements](documentação/Sistemas.md#equipamento-e-combate) | [Monster Level](documentação/Sistemas.md#monster-level) | [Estrutura do projeto](#-estrutura-do-projeto) | [Status dos recursos](documentação/Sistemas.md) |
+
+</div>
+
+---
+
+## 📚 Documentação Completa
+
+<div align="center">
+
+| 📘 Documento | 📘 Documento |
+|:---:|:---:|
+| [Bosses, Raids e desafios](documentação/Bosses_e_Raids.md) | [Battle Pass](documentação/Battle_Pass.md) |
+| [Sistemas do servidor](documentação/Sistemas.md) | [Instalação e configuração](documentação/Instalacao_e_Config.md) |
+| [Índice da Wiki](documentação/INDEX.md) | |
+
+</div>
+
+---
+
+## 🧭 Loop principal do servidor
+
+```mermaid
+flowchart LR
+    A[Entrar no mundo] --> B[Explorar hunts e quests]
+    B --> C[Enfrentar monstros e bosses]
+    C --> D[Ganhar loot e progresso]
+    D --> E[Completar tasks e missões]
+    E --> F[Avançar no Battle Pass]
+    F --> G[Melhorar equipamentos e habilidades]
+    G --> B
+```
+
+---
+
+## ✨ Sistemas e configuração
+
+O projeto inclui conteúdo de bosses e raids, Battle Pass sazonal, sistemas de caça e progressão de criaturas, além de recursos de equipamento como forge, imbuements, proficiency e augments. Consulte a [wiki](documentação/INDEX.md) para detalhes e caminhos do código.
+
+> **Importante:** a presença de scripts no repositório não significa que o sistema está habilitado no servidor. A maioria dos recursos opcionais vem desligada em `config.lua.dist`; alguns também dependem de cliente compatível. Confirme as opções no `config.lua` usado pela sua instalação.
+
+| Área | Exemplos no projeto | Referência |
+|:---|:---|:---|
+| Bosses e encontros | Bosses, raids, bosses de quests e Echo Raid | [Bosses e Raids](documentação/Bosses_e_Raids.md) |
+| Progressão | Battle Pass, Bounty Tasks, Weekly Tasks e Task Hunting | [Battle Pass](documentação/Battle_Pass.md) · [Sistemas](documentação/Sistemas.md) |
+| Criaturas | Bestiary, Bosstiary, prey e Monster Level | [Sistemas](documentação/Sistemas.md) |
+| Equipamentos | Forge, imbuements, weapon proficiency e augments | [Sistemas](documentação/Sistemas.md#equipamento-e-combate) |
+| Desafios | Soulpit, Soulseals e Echo Raid | [Sistemas](documentação/Sistemas.md#progressão-de-criaturas-e-desafios) |
+
+---
+
+## ⚙️ Configuração padrão
+
+Os valores abaixo são os do arquivo de exemplo `config.lua.dist`; a configuração local pode ser diferente.
+
+| Opção | Valor de exemplo |
+|:---|:---|
+| Arquivo de configuração | `config.lua` (criado a partir de `config.lua.dist`) |
+| Tipo de mundo | PvP |
+| Endereço local | `127.0.0.1` |
+| Porta de login/status | `7171` |
+| Porta de jogo | `7172` |
+| Battle Pass | Desativado por padrão |
+| Task Hunting / Bounty / Weekly | Desativados por padrão |
+| Bestiary / Echo Raid | Desativados por padrão |
+
+Veja [Instalação e configuração](documentação/Instalacao_e_Config.md) antes de colocar o servidor em operação.
+
+---
+
+## 🏗️ Build & Deploy
+
+O repositório traz presets CMake/vcpkg e um assistente de build para Linux/WSL. Com CMake, Ninja e `VCPKG_ROOT` configurados:
+
+```bash
+cmake --preset vcpkg
+cmake --build --preset vcpkg
+```
+
+Para consultar o assistente Linux/WSL:
+
+```bash
+./build.sh --help
+```
+
+O `start.sh` inicia um binário `./tfs` já compilado. Consulte o guia de [instalação e configuração](documentação/Instalacao_e_Config.md) para banco de dados, dependências e opções de execução.
+
+---
+
+## 📂 Estrutura do projeto
 
 ```text
 ElfenServer/
-├── data/             Scripts Lua, monstros, NPCs, mapas e dados do jogo
-├── studio/           Código C++ do servidor e testes do projeto
-├── tools/            Scripts de build, análise e manutenção
+├── data/             Scripts Lua, monstros, NPCs, raids e conteúdo do jogo
+├── studio/           Código C++ do servidor e testes
+├── tools/            Build, análise estática e utilitários
 ├── documentação/     Wiki do projeto em português
-├── config.lua.dist   Exemplo de configuração local
+├── config.lua.dist   Modelo de configuração
 ├── schema.sql        Schema inicial do banco de dados
 └── CMakePresets.json Presets de compilação
 ```
 
-## Build e execução
+---
 
-O fluxo de compilação suportado e os passos de configuração estão em [Instalação e configuração](documentação/Instalacao_e_Config.md). Em Linux/WSL, o projeto também oferece o assistente `build.sh`; consulte `./build.sh --help` antes de escolher as opções.
-
-## Documentação
-
-Acesse o [índice da wiki](documentação/INDEX.md) para guias de gameplay e referências técnicas. As páginas descrevem o comportamento encontrado nos arquivos do repositório; números, recompensas e disponibilidade podem mudar quando o conteúdo ou `config.lua` forem alterados.
-
-## Créditos e licença
+## 🤝 Créditos & Licença
 
 Consulte [`AUTHORS`](AUTHORS) e [`LICENSE`](LICENSE).
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,18,24&height=100&section=footer" width="100%"/>
+
+</div>
