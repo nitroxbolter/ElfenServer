@@ -26,10 +26,10 @@
 
 | 🐉 Bosses & Sistemas | 🎮 Gameplay | ⚙️ Infra | 📚 Documentação |
 |:---:|:---:|:---:|:---:|
-| [Bosses e Raids](documentação/Bosses_e_Raids.md) | [Battle Pass](documentação/Battle_Pass.md) | [Instalação](documentação/Instalacao_e_Config.md) | [Wiki completa](documentação/INDEX.md) |
-| [Task Board](documentação/Sistemas.md#caça-e-tarefas) | [Task Hunting](documentação/Sistemas.md#task-hunting) | [Build CMake](documentação/Instalacao_e_Config.md#compilar) | [Sistemas](documentação/Sistemas.md) |
-| [Echo Raid](documentação/Bosses_e_Raids.md#echo-raid) | [Bestiary & Prey](documentação/Sistemas.md#bestiary-charms-e-prey) | [Configuração](documentação/Instalacao_e_Config.md#configurar-banco-e-servidor) | [Build & Deploy](documentação/Instalacao_e_Config.md) |
-| [Forge & Imbuements](documentação/Sistemas.md#equipamento-e-combate) | [Monster Level](documentação/Sistemas.md#monster-level) | [Estrutura do projeto](#-estrutura-do-projeto) | [Status dos recursos](documentação/Sistemas.md) |
+| [Lista completa de bosses](documentação/Catalogo_Bosses.md) | [Battle Pass](documentação/Battle_Pass.md) | [Build Linux](documentação/Comandos.md#compilar-no-linux) | [Wiki completa](documentação/INDEX.md) |
+| [Bosses e Raids](documentação/Bosses_e_Raids.md) | [PvP e Frags](documentação/PvP_e_Frags.md) | [Visão geral e rates](documentação/Visao_Geral.md) | [Comandos](documentação/Comandos.md) |
+| [Task Board](documentação/Sistemas.md#caça-e-tarefas) | [VIP / Premium](documentação/VIP.md) | [Instalação](documentação/Instalacao_e_Config.md) | [Sistemas](documentação/Sistemas.md) |
+| [Echo Raid](documentação/Bosses_e_Raids.md#echo-raid) | [Bestiary & Prey](documentação/Sistemas.md#bestiary-charms-e-prey) | [Estrutura do projeto](#-estrutura-do-projeto) | [Build & Deploy](documentação/Instalacao_e_Config.md) |
 
 </div>
 
@@ -42,8 +42,10 @@
 | 📘 Documento | 📘 Documento |
 |:---:|:---:|
 | [Bosses, Raids e desafios](documentação/Bosses_e_Raids.md) | [Battle Pass](documentação/Battle_Pass.md) |
-| [Sistemas do servidor](documentação/Sistemas.md) | [Instalação e configuração](documentação/Instalacao_e_Config.md) |
-| [Índice da Wiki](documentação/INDEX.md) | |
+| [Catálogo completo de bosses](documentação/Catalogo_Bosses.md) | [PvP e frags](documentação/PvP_e_Frags.md) |
+| [Visão geral: rates e progressão](documentação/Visao_Geral.md) | [VIP / Premium](documentação/VIP.md) |
+| [Comandos e build Linux](documentação/Comandos.md) | [Sistemas do servidor](documentação/Sistemas.md) |
+| [Instalação e configuração](documentação/Instalacao_e_Config.md) | [Índice da Wiki](documentação/INDEX.md) |
 
 </div>
 

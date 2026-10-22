@@ -2,6 +2,8 @@
 
 Este guia descreve a estrutura de build existente no repositório. Consulte também as instruções atualizadas em `build.sh --help` e os comentários de `config.lua.dist`.
 
+Para um resumo pronto de comandos e exemplos de build Linux, consulte [Comandos e compilação](Comandos.md).
+
 ## Requisitos gerais
 
 - CMake 3.20 ou superior e um compilador C++ compatível.

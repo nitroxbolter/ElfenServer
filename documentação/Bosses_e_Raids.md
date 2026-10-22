@@ -4,7 +4,7 @@ O conteúdo de criaturas está em `data/monsters/`. O repositório mantém defin
 
 ## Catálogo no repositório
 
-Na revisão desta página, existem **109 arquivos** em `data/monsters/bosses/`, **55 arquivos** em `data/monsters/raids/` e **45 diretórios de quests** em `data/monsters/quests/`. Os totais contam arquivos/diretórios do repositório, não uma lista de encontros confirmados em produção.
+Na revisão desta página, existem **109 arquivos** em `data/monsters/bosses/`, **106 definições em pastas de bosses de quests**, **55 arquivos** em `data/monsters/raids/` e **45 diretórios de quests** em `data/monsters/quests/`. Os totais contam arquivos/diretórios do repositório, não uma lista de encontros confirmados em produção. A [lista completa de bosses, bosses de quests e criaturas de raid](Catalogo_Bosses.md) aponta para cada definição Lua.
 
 Alguns nomes encontrados no catálogo de bosses incluem Ahau, Bakragore, Ferumbras, Ghazbaran, Morgaroth, Orshabaal, Vemiath e Zushuka. Entre as criaturas usadas em raids estão Arachnir the Ancient One, Ferumbras, Ghazbaran, Morgaroth, Orshabaal e Zulazza the Corruptor. Os arquivos homônimos nos diretórios de monstros são a fonte dos atributos e ataques.
 

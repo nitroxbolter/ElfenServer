@@ -4,14 +4,14 @@ O Battle Pass é um sistema sazonal com missões de caça, progresso por pontos,
 
 ## Disponibilidade
 
-- O padrão em `config.lua.dist` é `battlePassSystemEnabled = false`.
+- O `config.lua` local deste workspace está com `battlePassSystemEnabled = true`; o arquivo modelo `config.lua.dist` mantém o padrão `false`.
 - A interface usa protocolo customizado e o script só atende jogadores com AstraClient compatível.
 - A configuração da temporada exige nível mínimo 8 e vocação (`minimumLevel = 8`, `requireVocation = true`).
 - Para aparecer em jogo, habilite o sistema na configuração do servidor, confira o cliente e reinicie/recarregue os scripts conforme o fluxo de operação.
 
 ## Como progride
 
-1. O personagem recebe missões diárias e missões gerais da temporada.
+1. O personagem elegível abre a interface do Battle Pass no cliente compatível e recebe missões diárias e missões gerais da temporada.
 2. Abates compatíveis avançam o progresso; o código compara o nome da criatura com os alvos definidos em `reward_battlepass.lua`.
 3. Ao completar uma missão, o jogador resgata os pontos da missão.
 4. Os pontos avançam a trilha de recompensas. O jogador precisa resgatar cada recompensa disponível.
