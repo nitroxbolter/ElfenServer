@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<raid>
+	<!-- Message broadcast -->
+	<announce delay="1000" type="warning" message="Dragons are attacking in Dragons Mountain!" />
+
+	<!-- Floor (z = 7) -->
+	<areaspawn delay="2000" fromx="32782" fromy="31578" fromz="7" tox="32815" toy="31607" toz="7">
+		<monster name="Dragon Lord" amount="10" />
+		<monster name="Dragon Lord Hatchling" amount="10" />
+	</areaspawn>
+
+	<!-- Floor (z = 6) -->
+	<areaspawn delay="2000" fromx="32782" fromy="31578" fromz="6" tox="32815" toy="31607" toz="6">
+		<monster name="Dragon" amount="20" />
+		<monster name="Dragon Hatchling" amount="20" />
+	</areaspawn>
+
+	<!-- Floor (z = 5) -->
+	<areaspawn delay="2000" fromx="32782" fromy="31578" fromz="5" tox="32815" toy="31607" toz="5">
+		<monster name="Dragon" amount="20" />
+		<monster name="Dragon Hatchling" amount="20" />
+	</areaspawn>
+
+	<!-- Floor (z = 4) -->
+	<areaspawn delay="2000" fromx="32782" fromy="31578" fromz="4" tox="32815" toy="31607" toz="4">
+		<monster name="Dragon Lord" amount="15" />
+		<monster name="Dragon Lord Hatchling" amount="15" />
+	</areaspawn>
+
+	<!-- Floor (z = 3) -->
+	<areaspawn delay="2000" fromx="32782" fromy="31578" fromz="3" tox="32815" toy="31607" toz="3">
+		<monster name="Dragon Lord" amount="5" />
+		<monster name="Dragon Lord Hatchling" amount="5" />
+	</areaspawn>
+</raid>

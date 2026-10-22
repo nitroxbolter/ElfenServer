@@ -1,0 +1,10 @@
+
+/data/cache/maps/*.tfsmc
+
+/key.pem
+/config.lua
+/config.lua.pre-*
+/compile_commands.json
+*.codex-backup-*
+*.backup-*
+*.pre-*
